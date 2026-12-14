@@ -56,6 +56,17 @@ const projects = [
     className: '',
     stat: '05',
   },
+  {
+  title: 'ESP32 TinyML Signal Recognition',
+  label: 'Edge AI, Waveform Classification',
+  description: 'An ESP32-based TinyML tool that trains and classifies eight types of waveforms directly on the microcontroller, with a local web dashboard for CSV uploads, signal visualization, predictions and real-time OLED output.',
+  tags: ['ESP32', 'C++', 'Python', 'TinyML', 'Machine Learning', 'Flask'],
+  href: 'https://github.com/muthugopi/ESP32-TinyML-Signal-Recognition',
+  gradient: 'from-emerald-400 to-cyan-600',
+  icon: 'bi-cpu-fill',
+  className: '',
+  stat: '06',
+},
 ];
 
 function ProjectCard({ project, index }) {
